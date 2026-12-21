@@ -1,0 +1,99 @@
+/* ==========================================================================
+   Design Tokens — Minimalist Engineering Editorial
+   Light (default warm paper) + Dark (obsidian charcoal)
+   ========================================================================== */
+
+:root {
+  /* Palette — Light */
+  --bg: #faf9f6;
+  --bg-elevated: #ffffff;
+  --bg-subtle: #f2f0eb;
+  --bg-hover: #eae7e0;
+  --bg-glass: rgba(250, 249, 246, 0.86);
+
+  --ink-primary: #141413;
+  --ink-secondary: #4e4d49;
+  --ink-muted: #7c7a74;
+  --ink-faint: #a6a39c;
+
+  --border: rgba(20, 20, 19, 0.09);
+  --border-strong: rgba(20, 20, 19, 0.18);
+  --border-subtle: rgba(20, 20, 19, 0.05);
+
+  --accent: #1d4ed8;
+  --accent-soft: rgba(29, 78, 216, 0.08);
+  --accent-border: rgba(29, 78, 216, 0.22);
+
+  --status-active: #15803d;
+  --status-active-soft: rgba(21, 128, 61, 0.12);
+
+  --warm-accent: #b45309;
+  --warm-soft: rgba(180, 83, 9, 0.09);
+
+  /* Typography */
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+  --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+  --font-mono: "SF Mono", "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Scale */
+  --text-xs: 0.75rem;     /* 12px */
+  --text-sm: 0.875rem;    /* 14px */
+  --text-base: 0.96875rem;/* 15.5px */
+  --text-lg: 1.125rem;    /* 18px */
+  --text-xl: 1.375rem;    /* 22px */
+  --text-2xl: 1.75rem;    /* 28px */
+  --text-3xl: clamp(2rem, 4vw, 2.75rem);
+
+  /* Layout */
+  --container-max: 1040px;
+  --prose-max: 720px;
+  --topbar-h: 60px;
+
+  /* Radius */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(20, 20, 19, 0.04);
+  --shadow-md: 0 6px 24px rgba(20, 20, 19, 0.06);
+  --shadow-lg: 0 18px 48px rgba(20, 20, 19, 0.09);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 150ms var(--ease-out);
+  --transition-base: 240ms var(--ease-out);
+}
+
+[data-theme="dark"] {
+  --bg: #0e0e0d;
+  --bg-elevated: #161615;
+  --bg-subtle: #1e1e1c;
+  --bg-hover: #262624;
+  --bg-glass: rgba(14, 14, 13, 0.85);
+
+  --ink-primary: #f2f1ed;
+  --ink-secondary: #b0aea8;
+  --ink-muted: #7d7b75;
+  --ink-faint: #55544f;
+
+  --border: rgba(255, 255, 255, 0.09);
+  --border-strong: rgba(255, 255, 255, 0.18);
+  --border-subtle: rgba(255, 255, 255, 0.045);
+
+  --accent: #6ea8fe;
+  --accent-soft: rgba(110, 168, 254, 0.12);
+  --accent-border: rgba(110, 168, 254, 0.28);
+
+  --status-active: #4ade80;
+  --status-active-soft: rgba(74, 222, 128, 0.12);
+
+  --warm-accent: #f59e0b;
+  --warm-soft: rgba(245, 158, 11, 0.12);
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.24);
+  --shadow-md: 0 8px 28px rgba(0, 0, 0, 0.32);
+  --shadow-lg: 0 20px 56px rgba(0, 0, 0, 0.48);
+}
