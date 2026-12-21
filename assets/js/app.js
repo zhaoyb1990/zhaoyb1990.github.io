@@ -509,7 +509,7 @@
             <span>${escapeHtml(p.location)} · ${escapeHtml(r.expYears)}</span>
             <a href="mailto:${escapeHtml(p.email)}">${escapeHtml(p.email)}</a>
             <a href="${escapeHtml(p.github)}" target="_blank" rel="noopener noreferrer">github.com/zhaoyb1990</a>
-            <span>zhaoyb1990.github.io</span>
+            <a href="https://zhaoyb.dev" target="_blank" rel="noopener noreferrer">zhaoyb.dev</a>
           </div>
         </header>
 
